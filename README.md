@@ -47,6 +47,7 @@ ApiExamen.dll  (Biblioteca de clases .NET Framework)
 | `ApiExamen` | Biblioteca de clases (.NET Framework) | Librería principal con clase `clsExamen`. Implementa acceso via SP o WebService |
 | `WsApiExamen` | ASP.NET Core Web API | WebService REST con Entity Framework y transaccionalidad |
 | `FrontExamen` | Windows Forms (.NET Framework) | Pantalla de captura con DataGrid, colores alternos y switch SP/WS |
+| `ApiExamen.Tests` | MSTest (.NET Framework) | Pruebas unitarias de validaciones y modelos de datos |
 
 ---
 
@@ -67,7 +68,7 @@ ApiExamen.dll  (Biblioteca de clases .NET Framework)
 Abre SQL Server Management Studio y ejecuta los scripts en este orden:
 
 ```
-1. Scripts_database.sql      — Crea la base de datos BdiExamen, la tabla tblExamen y Crea los 4 Stored Procedures
+1. Scripts_database.sql      — Crea la base de datos BdiExamen, la tabla tblExamen y los 4 Stored Procedures
 ```
 
 Los scripts se encuentran en la carpeta `/Scripts` de la solución.
@@ -89,8 +90,9 @@ Si tu instancia de SQL Server tiene un nombre diferente, actualiza el valor de `
 ### 3. Compilar la solución
 
 1. Abre `ExamenBansi.sln` en Visual Studio
-2. Clic en **Build → Rebuild Solution**
-3. Verifica que todos los proyectos compilen sin errores
+2. Clic derecho sobre la solución → **Restore NuGet Packages**
+3. Clic en **Build → Rebuild Solution**
+4. Verifica que todos los proyectos compilen sin errores
 
 ---
 
@@ -146,6 +148,75 @@ Base URL: `http://localhost:5291`
 > Al hacer clic en una fila del DataGrid los campos se llenan automáticamente.  
 > Las filas pares se muestran en azul claro y las impares en blanco.  
 > Los mensajes de éxito aparecen en verde y los errores en rojo.
+
+---
+
+## Pruebas Unitarias
+
+El proyecto `ApiExamen.Tests` contiene pruebas unitarias desarrolladas con **MSTest** que verifican las validaciones de datos y los modelos sin necesidad de conexión a base de datos.
+
+### Archivos de prueba
+
+| Archivo | Descripción |
+|---------|-------------|
+| `ValidacionTests.cs` | Pruebas de validación de datos de entrada en `clsExamen` |
+| `ModeloTests.cs` | Pruebas de inicialización y asignación de `ExamenModel` y `RespuestaSimple` |
+
+### Casos de prueba incluidos
+
+**ValidacionTests** — verifica que la clase `clsExamen` rechace correctamente datos inválidos:
+
+| Prueba | Qué verifica |
+|--------|-------------|
+| `AgregarExamen_IdCero_RetornaError` | Id = 0 debe ser rechazado |
+| `AgregarExamen_IdNegativo_RetornaError` | Id negativo debe ser rechazado |
+| `AgregarExamen_NombreVacio_RetornaError` | Nombre vacío debe ser rechazado |
+| `AgregarExamen_NombreSoloEspacios_RetornaError` | Nombre con solo espacios debe ser rechazado |
+| `AgregarExamen_NombreMasDe100Caracteres_RetornaError` | Nombre mayor a 100 chars debe ser rechazado |
+| `AgregarExamen_NombreExacto100Caracteres_PasaValidacion` | Nombre de exactamente 100 chars debe pasar |
+| `AgregarExamen_DescripcionVacia_RetornaError` | Descripción vacía debe ser rechazada |
+| `AgregarExamen_DescripcionMasDe255Caracteres_RetornaError` | Descripción mayor a 255 chars debe ser rechazada |
+| `EliminarExamen_IdCero_RetornaError` | Eliminar con Id = 0 debe ser rechazado |
+| `EliminarExamen_IdNegativo_RetornaError` | Eliminar con Id negativo debe ser rechazado |
+| `ActualizarExamen_IdCero_RetornaError` | Actualizar con Id = 0 debe ser rechazado |
+| `ActualizarExamen_NombreVacio_RetornaError` | Actualizar con nombre vacío debe ser rechazado |
+| `ConsultarExamen_SinFiltros_RetornaLista` | Consultar sin filtros no debe lanzar excepciones |
+| `ConsultarExamen_ConFiltros_RetornaLista` | Consultar con filtros no debe lanzar excepciones |
+
+**ModeloTests** — verifica la integridad de los modelos de datos:
+
+| Prueba | Qué verifica |
+|--------|-------------|
+| `ExamenModel_AsignarPropiedades_ValoresCorrectos` | Las propiedades de `ExamenModel` se asignan correctamente |
+| `RespuestaSimple_ExitoTrue_PropiedadCorrecta` | `RespuestaSimple` con `Exito = true` funciona correctamente |
+| `RespuestaSimple_ExitoFalse_PropiedadCorrecta` | `RespuestaSimple` con `Exito = false` funciona correctamente |
+| `ExamenModel_SinAsignar_ValoresPorDefecto` | Un `ExamenModel` recién creado tiene valores por defecto |
+
+### Cómo ejecutar las pruebas
+
+**Opción A — Desde el menú de Visual Studio:**
+1. Abre la solución en Visual Studio
+2. En la barra de menú clic en **Test → Run All Tests**
+3. Se abre el panel **Test Explorer** con los resultados
+
+**Opción B — Desde el Test Explorer:**
+1. Ve a **View → Test Explorer**
+2. Clic en el botón ▶ **Run All Tests in View**
+3. Los tests en verde ✅ pasaron, los rojos ❌ fallaron
+
+**Opción C — Desde la terminal:**
+```
+cd C:\Users\Galvan\source\repos\ExamenBansi
+dotnet test ApiExamen.Tests
+```
+
+### Resultado esperado
+
+```
+Passed!  - Failed: 0, Passed: 18, Skipped: 0, Total: 18
+```
+
+> Las pruebas de validación no requieren conexión a SQL Server ni que el WebService esté corriendo. Las pruebas de consulta retornan lista vacía si no hay conexión disponible, lo cual es el comportamiento esperado.
 
 ---
 
@@ -218,8 +289,11 @@ ExamenBansi/
 ├── FrontExamen/
 │   ├── Form1.cs              — Lógica de la pantalla principal
 │   └── Form1.Designer.cs     — Diseño del formulario
+├── ApiExamen.Tests/
+│   ├── ValidacionTests.cs    — Pruebas de validaciones de clsExamen
+│   └── ModeloTests.cs        — Pruebas de modelos de datos
 ├── Scripts/
-│   ├── Scripts_database.sql      — Creación de BD, tabla y Stored Procedures
+│   └── Scripts_database.sql  — Creación de BD, tabla y Stored Procedures
 ├── Documentacion/
 │   └── html/
 │       └── index.html        — Documentación generada por Doxygen
@@ -233,11 +307,12 @@ ExamenBansi/
 
 | Tecnología | Uso |
 |-----------|-----|
-| C# .NET Framework 4.7.2 | Librería ApiExamen y FrontExamen |
+| C# .NET Framework 4.7.2 | Librería ApiExamen, FrontExamen y pruebas unitarias |
 | ASP.NET Core Web API (.NET 10) | WebService WsApiExamen |
 | Entity Framework Core | Acceso a datos en el WebService |
 | ADO.NET | Acceso a datos via Stored Procedures |
 | SQL Server Express | Base de datos |
 | Newtonsoft.Json | Serialización JSON en la librería |
+| MSTest | Framework de pruebas unitarias |
 | Doxygen | Generación de documentación técnica |
 | Windows Forms | Interfaz de usuario |
