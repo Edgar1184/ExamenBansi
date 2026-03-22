@@ -1,0 +1,14 @@
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.csproj.AssemblyReference.cache
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.Properties.Resources.resources
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.csproj.GenerateResource.cache
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.csproj.CoreCompileInputs.cache
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\FrontExamen.exe.config
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\FrontExamen.exe
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\FrontExamen.pdb
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\ApiExamen.dll
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\ApiExamen.pdb
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExa.5B312382.Up2Date
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.exe
+C:\Users\Galvan\source\repos\ExamenBansi\FrontExamen\obj\Debug\FrontExamen.pdb

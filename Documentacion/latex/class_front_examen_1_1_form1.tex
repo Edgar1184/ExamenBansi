@@ -1,0 +1,346 @@
+\doxysection{Front\+Examen.\+Form1 Class Reference}
+\hypertarget{class_front_examen_1_1_form1}{}\label{class_front_examen_1_1_form1}\index{FrontExamen.Form1@{FrontExamen.Form1}}
+
+
+Ventana principal que gestiona la interacción del usuario con el servicio de exámenes.  
+
+
+Inheritance diagram for Front\+Examen.\+Form1:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_front_examen_1_1_form1}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_front_examen_1_1_form1_ad3fd14f664204cce169b1191ee9c11dd}{Form1}} ()
+\begin{DoxyCompactList}\small\item\em Constructor del formulario. Inicializa los componentes visuales. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+override void \doxymbox{\hyperlink{class_front_examen_1_1_form1_af5f06d6af58a20b12266384cff3edae1}{Dispose}} (bool disposing)
+\begin{DoxyCompactList}\small\item\em Limpiar los recursos que se estén usando. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_a9f4fdae78aefb90ceccc4f06c6d6b0f1}{btn\+Agregar\+\_\+\+Click}} (object sender, Event\+Args e)
+\begin{DoxyCompactList}\small\item\em Evento para disparar la inserción de un nuevo examen. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_a94bc3ed65b198bca5ecf62bc3d33c8af}{btn\+Actualizar\+\_\+\+Click}} (object sender, Event\+Args e)
+\begin{DoxyCompactList}\small\item\em Evento para actualizar un registro existente basado en el ID proporcionado. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_ad14a7f87d77d1b515a129cfa34dd2b5e}{btn\+Eliminar\+\_\+\+Click}} (object sender, Event\+Args e)
+\begin{DoxyCompactList}\small\item\em Evento que solicita la eliminación de un registro tras validar el ID. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_ad8e05ae9f07c3e6f5a8124f4038e4707}{btn\+Consultar\+\_\+\+Click}} (object sender, Event\+Args e)
+\begin{DoxyCompactList}\small\item\em Consulta registros y actualiza el Data\+Grid\+View con estilos visuales. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_a4fb49a5eb5182deaba85569ed03fb516}{Colorear\+Filas}} ()
+\begin{DoxyCompactList}\small\item\em Aplica un estilo de "{}\+Zebra Striping"{} al Data\+Grid\+View. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_a35fed6ef80d23b11c663cc9771261bf9}{Mostrar\+Mensaje}} (bool exito, string mensaje)
+\begin{DoxyCompactList}\small\item\em Centraliza la retroalimentación visual al usuario. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_front_examen_1_1_form1_a6bd84d74b928809b18f630d2cdf186cd}{Validar\+Campos}} ()
+\begin{DoxyCompactList}\small\item\em Realiza una validación previa de los controles antes de enviar datos a la API. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_afa923139d887b0a1cd5ab49bef39ae55}{Limpiar\+Campos}} ()
+\begin{DoxyCompactList}\small\item\em Restablece el estado de los controles de entrada de texto. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_ade363e6c7844153f6339e0e4b868631f}{dgv\+Resultados\+\_\+\+Cell\+Click}} (object sender, Data\+Grid\+View\+Cell\+Event\+Args e)
+\begin{DoxyCompactList}\small\item\em Al hacer clic en una fila del Data\+Grid llenar los campos automáticamente. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_ac865a14bdb839960f5778f47e4fee3ef}{txt\+Id\+\_\+\+Text\+Changed}} (object sender, Event\+Args e)
+\item 
+void \doxymbox{\hyperlink{class_front_examen_1_1_form1_af565d5e152701c751a20c6ea42e69837}{Initialize\+Component}} ()
+\begin{DoxyCompactList}\small\item\em Método necesario para admitir el Diseñador. No se puede modificar el contenido de este método con el editor de código. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_api_examen_1_1cls_examen}{cls\+Examen}} \doxymbox{\hyperlink{class_front_examen_1_1_form1_ac6e09ce23ceb097f23224dbb7405019d}{\+\_\+api}} = new \doxymbox{\hyperlink{class_api_examen_1_1cls_examen}{cls\+Examen}}()
+\begin{DoxyCompactList}\small\item\em Instancia de la clase lógica encargada de la comunicación con el Web\+Service o SQL directo. \end{DoxyCompactList}\item 
+System.\+Component\+Model.\+IContainer \doxymbox{\hyperlink{class_front_examen_1_1_form1_ab9f409c4ea69ef8bacf79b50d672146b}{components}} = null
+\begin{DoxyCompactList}\small\item\em Variable del diseñador necesaria. \end{DoxyCompactList}\item 
+System.\+Windows.\+Forms.\+Text\+Box \doxymbox{\hyperlink{class_front_examen_1_1_form1_a3d11f80e29bf59937c35e1427d0c086b}{txt\+Id}}
+\item 
+System.\+Windows.\+Forms.\+Text\+Box \doxymbox{\hyperlink{class_front_examen_1_1_form1_a4032cadcfa5e3faff60be50bdd85ceb9}{txt\+Nombre}}
+\item 
+System.\+Windows.\+Forms.\+Text\+Box \doxymbox{\hyperlink{class_front_examen_1_1_form1_a47a792820cd45ad9a92176efefcff10b}{txt\+Descripcion}}
+\item 
+System.\+Windows.\+Forms.\+Button \doxymbox{\hyperlink{class_front_examen_1_1_form1_a6ae6540442c02477271a7042aac2a95d}{btn\+Agregar}}
+\item 
+System.\+Windows.\+Forms.\+Button \doxymbox{\hyperlink{class_front_examen_1_1_form1_a48f2abc96d5dce3b63403687156962f6}{btn\+Actualizar}}
+\item 
+System.\+Windows.\+Forms.\+Button \doxymbox{\hyperlink{class_front_examen_1_1_form1_a4e829f0af3cdddfdb8b5249bc85aad31}{btn\+Eliminar}}
+\item 
+System.\+Windows.\+Forms.\+Button \doxymbox{\hyperlink{class_front_examen_1_1_form1_a00ed48b03eaf3be087d2b46b66f92c08}{btn\+Consultar}}
+\item 
+System.\+Windows.\+Forms.\+Data\+Grid\+View \doxymbox{\hyperlink{class_front_examen_1_1_form1_af3aece8726154c31dd64d00af43e0e2d}{dgv\+Resultados}}
+\item 
+System.\+Windows.\+Forms.\+Label \doxymbox{\hyperlink{class_front_examen_1_1_form1_ab638c9d41ebe32c53dd2b5bca4f5c5cf}{lbl\+Mensaje}}
+\item 
+System.\+Windows.\+Forms.\+Check\+Box \doxymbox{\hyperlink{class_front_examen_1_1_form1_a97e8eac227f9d5fad94428298ff9d87d}{chk\+Web\+Service}}
+\item 
+System.\+Windows.\+Forms.\+Label \doxymbox{\hyperlink{class_front_examen_1_1_form1_a6ace171ebb8df3428cf75184793d8bfe}{lbl\+Id}}
+\item 
+System.\+Windows.\+Forms.\+Label \doxymbox{\hyperlink{class_front_examen_1_1_form1_abd7aca32612c6a14a83a8639edf5cc48}{lbl\+Nombre}}
+\item 
+System.\+Windows.\+Forms.\+Label \doxymbox{\hyperlink{class_front_examen_1_1_form1_a92b2551460abb56865755e5cb0c49762}{lbl\+Descripcion}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Ventana principal que gestiona la interacción del usuario con el servicio de exámenes. 
+
+Implementa la lógica de validación visual, manejo de eventos de botones y actualización de la interfaz (Data\+Grid, Labels) basada en las respuestas de la API. 
+
+\label{doc-constructors}
+\Hypertarget{class_front_examen_1_1_form1_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_front_examen_1_1_form1_ad3fd14f664204cce169b1191ee9c11dd}\index{FrontExamen.Form1@{FrontExamen.Form1}!Form1@{Form1}}
+\index{Form1@{Form1}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{Form1()}{Form1()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ad3fd14f664204cce169b1191ee9c11dd} 
+Front\+Examen.\+Form1.\+Form1 (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor del formulario. Inicializa los componentes visuales. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_front_examen_1_1_form1_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_front_examen_1_1_form1_a94bc3ed65b198bca5ecf62bc3d33c8af}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnActualizar\_Click@{btnActualizar\_Click}}
+\index{btnActualizar\_Click@{btnActualizar\_Click}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnActualizar\_Click()}{btnActualizar\_Click()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a94bc3ed65b198bca5ecf62bc3d33c8af} 
+void Front\+Examen.\+Form1.\+btn\+Actualizar\+\_\+\+Click (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Evento para actualizar un registro existente basado en el ID proporcionado. 
+
+\Hypertarget{class_front_examen_1_1_form1_a9f4fdae78aefb90ceccc4f06c6d6b0f1}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnAgregar\_Click@{btnAgregar\_Click}}
+\index{btnAgregar\_Click@{btnAgregar\_Click}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnAgregar\_Click()}{btnAgregar\_Click()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a9f4fdae78aefb90ceccc4f06c6d6b0f1} 
+void Front\+Examen.\+Form1.\+btn\+Agregar\+\_\+\+Click (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Evento para disparar la inserción de un nuevo examen. 
+
+\Hypertarget{class_front_examen_1_1_form1_ad8e05ae9f07c3e6f5a8124f4038e4707}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnConsultar\_Click@{btnConsultar\_Click}}
+\index{btnConsultar\_Click@{btnConsultar\_Click}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnConsultar\_Click()}{btnConsultar\_Click()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ad8e05ae9f07c3e6f5a8124f4038e4707} 
+void Front\+Examen.\+Form1.\+btn\+Consultar\+\_\+\+Click (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Consulta registros y actualiza el Data\+Grid\+View con estilos visuales. 
+
+\Hypertarget{class_front_examen_1_1_form1_ad14a7f87d77d1b515a129cfa34dd2b5e}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnEliminar\_Click@{btnEliminar\_Click}}
+\index{btnEliminar\_Click@{btnEliminar\_Click}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnEliminar\_Click()}{btnEliminar\_Click()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ad14a7f87d77d1b515a129cfa34dd2b5e} 
+void Front\+Examen.\+Form1.\+btn\+Eliminar\+\_\+\+Click (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Evento que solicita la eliminación de un registro tras validar el ID. 
+
+\Hypertarget{class_front_examen_1_1_form1_a4fb49a5eb5182deaba85569ed03fb516}\index{FrontExamen.Form1@{FrontExamen.Form1}!ColorearFilas@{ColorearFilas}}
+\index{ColorearFilas@{ColorearFilas}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{ColorearFilas()}{ColorearFilas()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a4fb49a5eb5182deaba85569ed03fb516} 
+void Front\+Examen.\+Form1.\+Colorear\+Filas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Aplica un estilo de "{}\+Zebra Striping"{} al Data\+Grid\+View. 
+
+Mejora la legibilidad del usuario al alternar el fondo entre blanco y azul claro. \Hypertarget{class_front_examen_1_1_form1_ade363e6c7844153f6339e0e4b868631f}\index{FrontExamen.Form1@{FrontExamen.Form1}!dgvResultados\_CellClick@{dgvResultados\_CellClick}}
+\index{dgvResultados\_CellClick@{dgvResultados\_CellClick}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{dgvResultados\_CellClick()}{dgvResultados\_CellClick()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ade363e6c7844153f6339e0e4b868631f} 
+void Front\+Examen.\+Form1.\+dgv\+Resultados\+\_\+\+Cell\+Click (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Data\+Grid\+View\+Cell\+Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Al hacer clic en una fila del Data\+Grid llenar los campos automáticamente. 
+
+\Hypertarget{class_front_examen_1_1_form1_af5f06d6af58a20b12266384cff3edae1}\index{FrontExamen.Form1@{FrontExamen.Form1}!Dispose@{Dispose}}
+\index{Dispose@{Dispose}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{Dispose()}{Dispose()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_af5f06d6af58a20b12266384cff3edae1} 
+override void Front\+Examen.\+Form1.\+Dispose (\begin{DoxyParamCaption}\item[{bool}]{disposing}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [protected]}}
+
+
+
+Limpiar los recursos que se estén usando. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em disposing} & true si los recursos administrados se deben desechar; false en caso contrario.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_front_examen_1_1_form1_af565d5e152701c751a20c6ea42e69837}\index{FrontExamen.Form1@{FrontExamen.Form1}!InitializeComponent@{InitializeComponent}}
+\index{InitializeComponent@{InitializeComponent}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{InitializeComponent()}{InitializeComponent()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_af565d5e152701c751a20c6ea42e69837} 
+void Front\+Examen.\+Form1.\+Initialize\+Component (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Método necesario para admitir el Diseñador. No se puede modificar el contenido de este método con el editor de código. 
+
+\Hypertarget{class_front_examen_1_1_form1_afa923139d887b0a1cd5ab49bef39ae55}\index{FrontExamen.Form1@{FrontExamen.Form1}!LimpiarCampos@{LimpiarCampos}}
+\index{LimpiarCampos@{LimpiarCampos}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{LimpiarCampos()}{LimpiarCampos()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_afa923139d887b0a1cd5ab49bef39ae55} 
+void Front\+Examen.\+Form1.\+Limpiar\+Campos (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Restablece el estado de los controles de entrada de texto. 
+
+\Hypertarget{class_front_examen_1_1_form1_a35fed6ef80d23b11c663cc9771261bf9}\index{FrontExamen.Form1@{FrontExamen.Form1}!MostrarMensaje@{MostrarMensaje}}
+\index{MostrarMensaje@{MostrarMensaje}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{MostrarMensaje()}{MostrarMensaje()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a35fed6ef80d23b11c663cc9771261bf9} 
+void Front\+Examen.\+Form1.\+Mostrar\+Mensaje (\begin{DoxyParamCaption}\item[{bool}]{exito}{, }\item[{string}]{mensaje}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Centraliza la retroalimentación visual al usuario. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em exito} & Determina el color del texto (Verde para éxito, Rojo para error). \\
+\hline
+{\em mensaje} & Texto descriptivo a mostrar en el Label. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_front_examen_1_1_form1_ac865a14bdb839960f5778f47e4fee3ef}\index{FrontExamen.Form1@{FrontExamen.Form1}!txtId\_TextChanged@{txtId\_TextChanged}}
+\index{txtId\_TextChanged@{txtId\_TextChanged}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{txtId\_TextChanged()}{txtId\_TextChanged()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ac865a14bdb839960f5778f47e4fee3ef} 
+void Front\+Examen.\+Form1.\+txt\+Id\+\_\+\+Text\+Changed (\begin{DoxyParamCaption}\item[{object}]{sender}{, }\item[{Event\+Args}]{e}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a6bd84d74b928809b18f630d2cdf186cd}\index{FrontExamen.Form1@{FrontExamen.Form1}!ValidarCampos@{ValidarCampos}}
+\index{ValidarCampos@{ValidarCampos}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{ValidarCampos()}{ValidarCampos()}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a6bd84d74b928809b18f630d2cdf186cd} 
+bool Front\+Examen.\+Form1.\+Validar\+Campos (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Realiza una validación previa de los controles antes de enviar datos a la API. 
+
+\begin{DoxyReturn}{Returns}
+True si todos los datos cumplen con el formato; False en caso contrario. 
+\end{DoxyReturn}
+
+
+\label{doc-variable-members}
+\Hypertarget{class_front_examen_1_1_form1_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_front_examen_1_1_form1_ac6e09ce23ceb097f23224dbb7405019d}\index{FrontExamen.Form1@{FrontExamen.Form1}!\_api@{\_api}}
+\index{\_api@{\_api}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{\_api}{\_api}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ac6e09ce23ceb097f23224dbb7405019d} 
+\doxymbox{\hyperlink{class_api_examen_1_1cls_examen}{cls\+Examen}} Front\+Examen.\+Form1.\+\_\+api = new \doxymbox{\hyperlink{class_api_examen_1_1cls_examen}{cls\+Examen}}()\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Instancia de la clase lógica encargada de la comunicación con el Web\+Service o SQL directo. 
+
+\Hypertarget{class_front_examen_1_1_form1_a48f2abc96d5dce3b63403687156962f6}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnActualizar@{btnActualizar}}
+\index{btnActualizar@{btnActualizar}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnActualizar}{btnActualizar}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a48f2abc96d5dce3b63403687156962f6} 
+System.\+Windows.\+Forms.\+Button Front\+Examen.\+Form1.\+btn\+Actualizar\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a6ae6540442c02477271a7042aac2a95d}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnAgregar@{btnAgregar}}
+\index{btnAgregar@{btnAgregar}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnAgregar}{btnAgregar}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a6ae6540442c02477271a7042aac2a95d} 
+System.\+Windows.\+Forms.\+Button Front\+Examen.\+Form1.\+btn\+Agregar\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a00ed48b03eaf3be087d2b46b66f92c08}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnConsultar@{btnConsultar}}
+\index{btnConsultar@{btnConsultar}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnConsultar}{btnConsultar}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a00ed48b03eaf3be087d2b46b66f92c08} 
+System.\+Windows.\+Forms.\+Button Front\+Examen.\+Form1.\+btn\+Consultar\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a4e829f0af3cdddfdb8b5249bc85aad31}\index{FrontExamen.Form1@{FrontExamen.Form1}!btnEliminar@{btnEliminar}}
+\index{btnEliminar@{btnEliminar}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{btnEliminar}{btnEliminar}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a4e829f0af3cdddfdb8b5249bc85aad31} 
+System.\+Windows.\+Forms.\+Button Front\+Examen.\+Form1.\+btn\+Eliminar\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a97e8eac227f9d5fad94428298ff9d87d}\index{FrontExamen.Form1@{FrontExamen.Form1}!chkWebService@{chkWebService}}
+\index{chkWebService@{chkWebService}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{chkWebService}{chkWebService}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a97e8eac227f9d5fad94428298ff9d87d} 
+System.\+Windows.\+Forms.\+Check\+Box Front\+Examen.\+Form1.\+chk\+Web\+Service\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_ab9f409c4ea69ef8bacf79b50d672146b}\index{FrontExamen.Form1@{FrontExamen.Form1}!components@{components}}
+\index{components@{components}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{components}{components}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ab9f409c4ea69ef8bacf79b50d672146b} 
+System.\+Component\+Model.\+IContainer Front\+Examen.\+Form1.\+components = null\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Variable del diseñador necesaria. 
+
+\Hypertarget{class_front_examen_1_1_form1_af3aece8726154c31dd64d00af43e0e2d}\index{FrontExamen.Form1@{FrontExamen.Form1}!dgvResultados@{dgvResultados}}
+\index{dgvResultados@{dgvResultados}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{dgvResultados}{dgvResultados}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_af3aece8726154c31dd64d00af43e0e2d} 
+System.\+Windows.\+Forms.\+Data\+Grid\+View Front\+Examen.\+Form1.\+dgv\+Resultados\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a92b2551460abb56865755e5cb0c49762}\index{FrontExamen.Form1@{FrontExamen.Form1}!lblDescripcion@{lblDescripcion}}
+\index{lblDescripcion@{lblDescripcion}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{lblDescripcion}{lblDescripcion}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a92b2551460abb56865755e5cb0c49762} 
+System.\+Windows.\+Forms.\+Label Front\+Examen.\+Form1.\+lbl\+Descripcion\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a6ace171ebb8df3428cf75184793d8bfe}\index{FrontExamen.Form1@{FrontExamen.Form1}!lblId@{lblId}}
+\index{lblId@{lblId}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{lblId}{lblId}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a6ace171ebb8df3428cf75184793d8bfe} 
+System.\+Windows.\+Forms.\+Label Front\+Examen.\+Form1.\+lbl\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_ab638c9d41ebe32c53dd2b5bca4f5c5cf}\index{FrontExamen.Form1@{FrontExamen.Form1}!lblMensaje@{lblMensaje}}
+\index{lblMensaje@{lblMensaje}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{lblMensaje}{lblMensaje}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_ab638c9d41ebe32c53dd2b5bca4f5c5cf} 
+System.\+Windows.\+Forms.\+Label Front\+Examen.\+Form1.\+lbl\+Mensaje\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_abd7aca32612c6a14a83a8639edf5cc48}\index{FrontExamen.Form1@{FrontExamen.Form1}!lblNombre@{lblNombre}}
+\index{lblNombre@{lblNombre}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{lblNombre}{lblNombre}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_abd7aca32612c6a14a83a8639edf5cc48} 
+System.\+Windows.\+Forms.\+Label Front\+Examen.\+Form1.\+lbl\+Nombre\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a47a792820cd45ad9a92176efefcff10b}\index{FrontExamen.Form1@{FrontExamen.Form1}!txtDescripcion@{txtDescripcion}}
+\index{txtDescripcion@{txtDescripcion}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{txtDescripcion}{txtDescripcion}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a47a792820cd45ad9a92176efefcff10b} 
+System.\+Windows.\+Forms.\+Text\+Box Front\+Examen.\+Form1.\+txt\+Descripcion\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a3d11f80e29bf59937c35e1427d0c086b}\index{FrontExamen.Form1@{FrontExamen.Form1}!txtId@{txtId}}
+\index{txtId@{txtId}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{txtId}{txtId}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a3d11f80e29bf59937c35e1427d0c086b} 
+System.\+Windows.\+Forms.\+Text\+Box Front\+Examen.\+Form1.\+txt\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{class_front_examen_1_1_form1_a4032cadcfa5e3faff60be50bdd85ceb9}\index{FrontExamen.Form1@{FrontExamen.Form1}!txtNombre@{txtNombre}}
+\index{txtNombre@{txtNombre}!FrontExamen.Form1@{FrontExamen.Form1}}
+\doxysubsubsection{\texorpdfstring{txtNombre}{txtNombre}}
+{\footnotesize\ttfamily \label{class_front_examen_1_1_form1_a4032cadcfa5e3faff60be50bdd85ceb9} 
+System.\+Windows.\+Forms.\+Text\+Box Front\+Examen.\+Form1.\+txt\+Nombre\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+Front\+Examen/\+\doxymbox{\hyperlink{_form1_8cs}{Form1.\+cs}}\item 
+Front\+Examen/\+\doxymbox{\hyperlink{_form1_8_designer_8cs}{Form1.\+Designer.\+cs}}\end{DoxyCompactItemize}

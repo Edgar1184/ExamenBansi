@@ -1,0 +1,11 @@
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\obj\Debug\ApiExamen.csproj.AssemblyReference.cache
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\obj\Debug\ApiExamen.csproj.CoreCompileInputs.cache
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\ApiExamen.dll
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\ApiExamen.pdb
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\obj\Debug\ApiExamen.csproj.Up2Date
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\obj\Debug\ApiExamen.dll
+C:\Users\Galvan\source\repos\ExamenBansi\ApiExamen\obj\Debug\ApiExamen.pdb

@@ -1,0 +1,151 @@
+\doxysection{Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller Class Reference}
+\hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller}{}\label{class_ws_api_examen_1_1_controllers_1_1_examen_controller}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+
+
+Controlador de API para gestionar las operaciones CRUD de la entidad \doxylink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}.  
+
+
+Inheritance diagram for Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_ws_api_examen_1_1_controllers_1_1_examen_controller}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a531d60b131ddbf77575173c0d3c49ac6}{Examen\+Controller}} (\doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}} db)
+\begin{DoxyCompactList}\small\item\em Constructor con Inyección de Dependencias. \end{DoxyCompactList}\item 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a60542bd1e8029b76a21cd09724691747}{Agregar\+Examen}} (\+[From\+Body]\+ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}} examen)
+\begin{DoxyCompactList}\small\item\em Crea un nuevo registro de examen en la base de datos. \end{DoxyCompactList}\item 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a3cf38232b89fdf2ca918af329b6db53a}{Actualizar\+Examen}} (\+[From\+Body]\+ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}} examen)
+\begin{DoxyCompactList}\small\item\em Actualiza un examen existente filtrado por su identificador. \end{DoxyCompactList}\item 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab55a6bb7b2963157c93bcf3f3485d11a}{Eliminar\+Examen}} (int id\+Examen)
+\begin{DoxyCompactList}\small\item\em Elimina físicamente un examen de la base de datos mediante su ID. \end{DoxyCompactList}\item 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}} $>$ $>$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab946622d5c6943b41846c7dd88181d5c}{Consultar\+Examen}} (string nombre=null, string descripcion=null)
+\begin{DoxyCompactList}\small\item\em Consulta exámenes aplicando filtros opcionales de búsqueda. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+readonly \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}} \doxymbox{\hyperlink{class_ws_api_examen_1_1_controllers_1_1_examen_controller_abaa5329d061a0f216726a4ab6ac3b294}{\+\_\+db}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Controlador de API para gestionar las operaciones CRUD de la entidad \doxylink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}. 
+
+Proporciona endpoints para agregar, actualizar, eliminar y consultar exámenes utilizando Entity Framework Core con soporte de transacciones asíncronas. 
+
+\label{doc-constructors}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a531d60b131ddbf77575173c0d3c49ac6}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!ExamenController@{ExamenController}}
+\index{ExamenController@{ExamenController}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{ExamenController()}{ExamenController()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a531d60b131ddbf77575173c0d3c49ac6} 
+Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+Examen\+Controller (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}}}]{db}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor con Inyección de Dependencias. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em db} & Contexto de base de datos inyectado. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a3cf38232b89fdf2ca918af329b6db53a}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!ActualizarExamen@{ActualizarExamen}}
+\index{ActualizarExamen@{ActualizarExamen}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{ActualizarExamen()}{ActualizarExamen()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a3cf38232b89fdf2ca918af329b6db53a} 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+Actualizar\+Examen (\begin{DoxyParamCaption}\item[{\+[\+From\+Body]\+ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}}}]{examen}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Actualiza un examen existente filtrado por su identificador. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em examen} & Datos actualizados del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Respuesta con el resultado de la actualización.
+\end{DoxyReturn}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a60542bd1e8029b76a21cd09724691747}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!AgregarExamen@{AgregarExamen}}
+\index{AgregarExamen@{AgregarExamen}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{AgregarExamen()}{AgregarExamen()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_a60542bd1e8029b76a21cd09724691747} 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+Agregar\+Examen (\begin{DoxyParamCaption}\item[{\+[\+From\+Body]\+ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}}}]{examen}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Crea un nuevo registro de examen en la base de datos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em examen} & Objeto con los datos del examen a insertar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Un objeto \doxylink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple} indicando el éxito o fallo de la operación.
+\end{DoxyReturn}
+$<$response code="{}200"{}$>$Retorna el estado de la inserción.$<$/\+response$>$ \Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab946622d5c6943b41846c7dd88181d5c}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!ConsultarExamen@{ConsultarExamen}}
+\index{ConsultarExamen@{ConsultarExamen}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{ConsultarExamen()}{ConsultarExamen()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab946622d5c6943b41846c7dd88181d5c} 
+async Task$<$ List$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}} $>$ $>$ Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+Consultar\+Examen (\begin{DoxyParamCaption}\item[{string}]{nombre}{ = {\ttfamily null}, }\item[{string}]{descripcion}{ = {\ttfamily null}}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Consulta exámenes aplicando filtros opcionales de búsqueda. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & Filtro parcial por nombre (opcional).\\
+\hline
+{\em descripcion} & Filtro parcial por descripción (opcional).\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Una lista de objetos \doxylink{class_ws_api_examen_1_1_models_1_1_examen}{Examen} que coinciden con el criterio.
+\end{DoxyReturn}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab55a6bb7b2963157c93bcf3f3485d11a}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!EliminarExamen@{EliminarExamen}}
+\index{EliminarExamen@{EliminarExamen}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{EliminarExamen()}{EliminarExamen()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_ab55a6bb7b2963157c93bcf3f3485d11a} 
+async Task$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_respuesta_simple}{Respuesta\+Simple}} $>$ Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+Eliminar\+Examen (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina físicamente un examen de la base de datos mediante su ID. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador único del registro a borrar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Respuesta confirmando la eliminación.
+\end{DoxyReturn}
+
+
+\label{doc-variable-members}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_ws_api_examen_1_1_controllers_1_1_examen_controller_abaa5329d061a0f216726a4ab6ac3b294}\index{WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}!\_db@{\_db}}
+\index{\_db@{\_db}!WsApiExamen.Controllers.ExamenController@{WsApiExamen.Controllers.ExamenController}}
+\doxysubsubsection{\texorpdfstring{\_db}{\_db}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_controllers_1_1_examen_controller_abaa5329d061a0f216726a4ab6ac3b294} 
+readonly \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}} Ws\+Api\+Examen.\+Controllers.\+Examen\+Controller.\+\_\+db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Ws\+Api\+Examen/\+\+Controllers/\+\doxymbox{\hyperlink{_examen_controller_8cs}{Examen\+Controller.\+cs}}\end{DoxyCompactItemize}

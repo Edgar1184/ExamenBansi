@@ -1,0 +1,83 @@
+\doxysection{Api\+Examen.\+Logger Class Reference}
+\hypertarget{class_api_examen_1_1_logger}{}\label{class_api_examen_1_1_logger}\index{ApiExamen.Logger@{ApiExamen.Logger}}
+
+
+Clase utilitaria para registro de eventos y errores en archivo de texto. Permite trazabilidad de operaciones sin depender de frameworks externos.  
+
+
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \doxymbox{\hyperlink{class_api_examen_1_1_logger_afc977d33792cef84d7b12d62cde1efa5}{Log\+Error}} (string metodo, string error)
+\begin{DoxyCompactList}\small\item\em Escribe una entrada de error en el archivo de log con fecha y hora. \end{DoxyCompactList}\item 
+static void \doxymbox{\hyperlink{class_api_examen_1_1_logger_af6ca2e99bb9dbcd61d32342d3def35b0}{Log\+Info}} (string metodo, string mensaje)
+\begin{DoxyCompactList}\small\item\em Escribe una entrada informativa en el archivo de log con fecha y hora. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static string \doxymbox{\hyperlink{class_api_examen_1_1_logger_a98f8a23bc618d6bc299590c1e5b4f54c}{\+\_\+ruta}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase utilitaria para registro de eventos y errores en archivo de texto. Permite trazabilidad de operaciones sin depender de frameworks externos. 
+
+\label{doc-func-members}
+\Hypertarget{class_api_examen_1_1_logger_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_api_examen_1_1_logger_afc977d33792cef84d7b12d62cde1efa5}\index{ApiExamen.Logger@{ApiExamen.Logger}!LogError@{LogError}}
+\index{LogError@{LogError}!ApiExamen.Logger@{ApiExamen.Logger}}
+\doxysubsubsection{\texorpdfstring{LogError()}{LogError()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1_logger_afc977d33792cef84d7b12d62cde1efa5} 
+void Api\+Examen.\+Logger.\+Log\+Error (\begin{DoxyParamCaption}\item[{string}]{metodo}{, }\item[{string}]{error}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Escribe una entrada de error en el archivo de log con fecha y hora. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em metodo} & Nombre del método donde ocurrió el error.\\
+\hline
+{\em error} & Mensaje de error a registrar.\\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_api_examen_1_1_logger_af6ca2e99bb9dbcd61d32342d3def35b0}\index{ApiExamen.Logger@{ApiExamen.Logger}!LogInfo@{LogInfo}}
+\index{LogInfo@{LogInfo}!ApiExamen.Logger@{ApiExamen.Logger}}
+\doxysubsubsection{\texorpdfstring{LogInfo()}{LogInfo()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1_logger_af6ca2e99bb9dbcd61d32342d3def35b0} 
+void Api\+Examen.\+Logger.\+Log\+Info (\begin{DoxyParamCaption}\item[{string}]{metodo}{, }\item[{string}]{mensaje}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Escribe una entrada informativa en el archivo de log con fecha y hora. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em metodo} & Nombre del método que ejecutó la operación.\\
+\hline
+{\em mensaje} & Mensaje informativo a registrar.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-variable-members}
+\Hypertarget{class_api_examen_1_1_logger_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_api_examen_1_1_logger_a98f8a23bc618d6bc299590c1e5b4f54c}\index{ApiExamen.Logger@{ApiExamen.Logger}!\_ruta@{\_ruta}}
+\index{\_ruta@{\_ruta}!ApiExamen.Logger@{ApiExamen.Logger}}
+\doxysubsubsection{\texorpdfstring{\_ruta}{\_ruta}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1_logger_a98f8a23bc618d6bc299590c1e5b4f54c} 
+string Api\+Examen.\+Logger.\+\_\+ruta\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =}
+\DoxyCodeLine{Path.Combine(AppDomain.CurrentDomain.BaseDirectory,\ \textcolor{stringliteral}{"{}log\_examen.txt"{}})}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Api\+Examen/\+\doxymbox{\hyperlink{_logger_8cs}{Logger.\+cs}}\end{DoxyCompactItemize}

@@ -1,0 +1,16 @@
+[2026-03-21 19:19:12] ERROR en ActualizarExamen: Error: El Id debe ser mayor a cero.
+[2026-03-21 19:19:12] ERROR en ActualizarExamen: Error: El Nombre no puede estar vacío.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: La Descripción no puede tener más de 255 caracteres.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: La Descripción no puede estar vacía.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: El Id debe ser mayor a cero.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: El Id debe ser mayor a cero.
+[2026-03-21 19:19:12] INFO  en AgregarViaSP: Registro insertado con Id: 999999
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: El Nombre no puede tener más de 100 caracteres.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: El Nombre no puede estar vacío.
+[2026-03-21 19:19:12] ERROR en AgregarExamen: Error: El Nombre no puede estar vacío.
+[2026-03-21 19:19:12] INFO  en ConsultarExamen: Consulta iniciada — Nombre: 'test' Descripcion: 'prueba'
+[2026-03-21 19:19:12] INFO  en ConsultarViaSP: 0 registro(s) encontrado(s).
+[2026-03-21 19:19:12] INFO  en ConsultarExamen: Consulta iniciada — Nombre: '(sin filtro)' Descripcion: '(sin filtro)'
+[2026-03-21 19:19:12] INFO  en ConsultarViaSP: 3 registro(s) encontrado(s).
+[2026-03-21 19:19:12] ERROR en EliminarExamen: Error: El Id debe ser mayor a cero.
+[2026-03-21 19:19:12] ERROR en EliminarExamen: Error: El Id debe ser mayor a cero.

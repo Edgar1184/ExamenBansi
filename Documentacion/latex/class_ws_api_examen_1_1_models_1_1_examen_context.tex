@@ -1,0 +1,93 @@
+\doxysection{Ws\+Api\+Examen.\+Models.\+Examen\+Context Class Reference}
+\hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context}{}\label{class_ws_api_examen_1_1_models_1_1_examen_context}\index{WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}}
+
+
+Contexto de base de datos de Entity Framework Core para la gestión de Exámenes.  
+
+
+Inheritance diagram for Ws\+Api\+Examen.\+Models.\+Examen\+Context:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_ws_api_examen_1_1_models_1_1_examen_context}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context_a30a56fc1c19b8d795d2ed3b39a98b320}{Examen\+Context}} (Db\+Context\+Options$<$ Examen\+Context $>$ options)
+\begin{DoxyCompactList}\small\item\em Inicializa una nueva instancia de la clase \doxylink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+override void \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context_a882356c655cd61036c2b2858b9bcc806}{On\+Model\+Creating}} (Model\+Builder model\+Builder)
+\begin{DoxyCompactList}\small\item\em Configuración avanzada del modelo de datos mediante Fluent API. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+Db\+Set$<$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}} $>$ \doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen_context_a095d7dc5242c74cddaed8d43a5b8cdea}{tbl\+Examen}}\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\begin{DoxyCompactList}\small\item\em Conjunto de datos (Entity Set) que representa la tabla tbl\+Examen. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Contexto de base de datos de Entity Framework Core para la gestión de Exámenes. 
+
+Esta clase actúa como la unidad de trabajo (Unit of Work) encargada de comunicar las entidades de C\# con las tablas físicas de SQL Server. 
+
+\label{doc-constructors}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_a30a56fc1c19b8d795d2ed3b39a98b320}\index{WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}!ExamenContext@{ExamenContext}}
+\index{ExamenContext@{ExamenContext}!WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}}
+\doxysubsubsection{\texorpdfstring{ExamenContext()}{ExamenContext()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_models_1_1_examen_context_a30a56fc1c19b8d795d2ed3b39a98b320} 
+Ws\+Api\+Examen.\+Models.\+Examen\+Context.\+Examen\+Context (\begin{DoxyParamCaption}\item[{Db\+Context\+Options$<$ Examen\+Context $>$}]{options}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Inicializa una nueva instancia de la clase \doxylink{class_ws_api_examen_1_1_models_1_1_examen_context}{Examen\+Context}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em options} & Las opciones de configuración (Connection String, Proveedor de BD, etc.).\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_a882356c655cd61036c2b2858b9bcc806}\index{WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}!OnModelCreating@{OnModelCreating}}
+\index{OnModelCreating@{OnModelCreating}!WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}}
+\doxysubsubsection{\texorpdfstring{OnModelCreating()}{OnModelCreating()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_models_1_1_examen_context_a882356c655cd61036c2b2858b9bcc806} 
+override void Ws\+Api\+Examen.\+Models.\+Examen\+Context.\+On\+Model\+Creating (\begin{DoxyParamCaption}\item[{Model\+Builder}]{model\+Builder}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [protected]}}
+
+
+
+Configuración avanzada del modelo de datos mediante Fluent API. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em model\+Builder} & El constructor de modelos utilizado para mapear entidades.\\
+\hline
+\end{DoxyParams}
+Se utiliza para definir nombres de tablas, llaves primarias y relaciones que no se pueden inferir mediante convenciones o Data Annotations. 
+
+\label{doc-property-members}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_ws_api_examen_1_1_models_1_1_examen_context_a095d7dc5242c74cddaed8d43a5b8cdea}\index{WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}!tblExamen@{tblExamen}}
+\index{tblExamen@{tblExamen}!WsApiExamen.Models.ExamenContext@{WsApiExamen.Models.ExamenContext}}
+\doxysubsubsection{\texorpdfstring{tblExamen}{tblExamen}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_models_1_1_examen_context_a095d7dc5242c74cddaed8d43a5b8cdea} 
+Db\+Set$<$\doxymbox{\hyperlink{class_ws_api_examen_1_1_models_1_1_examen}{Examen}}$>$ Ws\+Api\+Examen.\+Models.\+Examen\+Context.\+tbl\+Examen\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Conjunto de datos (Entity Set) que representa la tabla tbl\+Examen. 
+
+Repositorio para realizar operaciones CRUD sobre Exámenes.
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Ws\+Api\+Examen/\+\+Models/\+\doxymbox{\hyperlink{_examen_context_8cs}{Examen\+Context.\+cs}}\end{DoxyCompactItemize}

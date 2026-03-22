@@ -1,0 +1,421 @@
+\doxysection{Api\+Examen.\+cls\+Examen Class Reference}
+\hypertarget{class_api_examen_1_1cls_examen}{}\label{class_api_examen_1_1cls_examen}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+
+
+Implementa conmutación entre acceso directo a base de datos mediante Stored Procedures (ADO.\+NET) y consumo de Web API REST.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_ab93878765639bee600eef54b869b8f7e}{Agregar\+Examen}} (int id, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Agrega un nuevo registro de examen a la base de datos. Valida los datos de entrada antes de proceder a cualquier capa de persistencia. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a5c05497399dd6dfb78147e3b5e0c7b78}{Actualizar\+Examen}} (int id, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Modifica un registro existente de examen en la base de datos. Valida los datos de entrada antes de proceder. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_ae10188adee6628afcec5030b8d20c7d5}{Eliminar\+Examen}} (int id)
+\begin{DoxyCompactList}\small\item\em Elimina un registro de examen de la base de datos por su identificador. Valida que el Id sea mayor a cero antes de proceder. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_afef8401b1d358ebbaac8d35665523843}{Consultar\+Examen}} (string nombre=null, string descripcion=null)
+\begin{DoxyCompactList}\small\item\em Consulta registros de examen aplicando filtros opcionales por nombre y/\+o descripción. Si no se proporcionan filtros retorna todos los registros existentes. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+bool \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}} = false\hspace{0.3cm}{\ttfamily  \+[get, set]\+}
+\begin{DoxyCompactList}\small\item\em Indica el modo de acceso a datos que utilizará la clase. {\ttfamily true} para consumir el Web\+Service REST. {\ttfamily false} para ejecutar Stored Procedures directamente. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_aafe6d2535d4eb610bbc5d7cb10971880}{Agregar\+Via\+SP}} (int id\+Examen, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la inserción de un registro invocando el Stored Procedure {\ttfamily sp\+Agregar} mediante ADO.\+NET con parámetros de salida para control de errores en base de datos. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_af115c5d9ca7b7d40d18e8cf5f2194492}{Agregar\+Via\+Web\+Service}} (int id\+Examen, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la inserción de un registro mediante una petición HTTP POST al Web\+Service, serializando el objeto \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} a formato JSON en el cuerpo de la petición. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a1767fdcfe7358ec4b0bf7383097ac64e}{Actualizar\+Via\+SP}} (int id\+Examen, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la actualización de un registro invocando el Stored Procedure {\ttfamily sp\+Actualizar} mediante ADO.\+NET. Retorna error si el registro no existe. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a9741fa77b20b295beeedfb03e43d04f3}{Actualizar\+Via\+Web\+Service}} (int id\+Examen, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la actualización de un registro mediante una petición HTTP PUT al Web\+Service, enviando el objeto \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} serializado como JSON. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a7a54a442963e43611e9f91ffa3c24ae3}{Eliminar\+Via\+SP}} (int id\+Examen)
+\begin{DoxyCompactList}\small\item\em Ejecuta la eliminación de un registro invocando el Stored Procedure {\ttfamily sp\+Eliminar} mediante ADO.\+NET. Retorna error si el registro no existe en la base de datos. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a84efff34d2a7bda22e393b0dc16498f5}{Eliminar\+Via\+Web\+Service}} (int id)
+\begin{DoxyCompactList}\small\item\em Ejecuta la eliminación de un registro mediante una petición HTTP DELETE al Web\+Service, enviando el identificador del registro directamente en la URL. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a3a9ca759f32ced19dfab7e0dc38b2b30}{Consultar\+Via\+SP}} (string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la consulta invocando el Stored Procedure {\ttfamily sp\+Consultar} mediante ADO.\+NET. Utiliza un System.\+Data.\+Sql\+Client.\+Sql\+Data\+Reader para iterar los resultados y construir la lista de objetos \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model}. \end{DoxyCompactList}\item 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_ab44ca605df74bdb68654199dd2d7f963}{Consultar\+Via\+Web\+Service}} (string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Ejecuta la consulta mediante una petición HTTP GET al Web\+Service, enviando los parámetros de búsqueda como Query\+String en la URL. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a5e0e61a644a4c0de98f3c70c707edfe3}{Validar}} (int id, string nombre, string descripcion)
+\begin{DoxyCompactList}\small\item\em Aplica las reglas de negocio para verificar la integridad de los datos antes de persistirlos en cualquier capa de almacenamiento. Este método es invocado por todos los orquestadores de escritura. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a51dd289e8c20298eb270580190e5ee07}{\+\_\+connection\+String}}
+\begin{DoxyCompactList}\small\item\em Cadena de conexión para la instancia local de SQL Server Express. Utiliza autenticación de Windows (Integrated Security). \end{DoxyCompactList}\item 
+string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_adff2183996ebf1d51b2117f3835a0dbe}{\+\_\+url\+Web\+Service}}
+\begin{DoxyCompactList}\small\item\em URL base donde se encuentra hosteada la Web API. Debe coincidir con el puerto configurado en \doxylink{namespace_ws_api_examen}{Ws\+Api\+Examen}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a20cfbad236d38bca82be6c4ff11f3cec}{SP\+\_\+\+AGREGAR}} = "{}sp\+Agregar"{}
+\item 
+const string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a23299737df08e51bf6c660dbdb39585e}{SP\+\_\+\+ACTUALIZAR}} = "{}sp\+Actualizar"{}
+\item 
+const string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a6fff4f3a2392b22292740e22f318282c}{SP\+\_\+\+ELIMINAR}} = "{}sp\+Eliminar"{}
+\item 
+const string \doxymbox{\hyperlink{class_api_examen_1_1cls_examen_a2c03d06c5da94d0f945f71cd0803669f}{SP\+\_\+\+CONSULTAR}} = "{}sp\+Consultar"{}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implementa conmutación entre acceso directo a base de datos mediante Stored Procedures (ADO.\+NET) y consumo de Web API REST. 
+
+Para cambiar el modo de operación usar la propiedad \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. true = consume el Web\+Service \doxylink{namespace_ws_api_examen}{Ws\+Api\+Examen} vía HTTP. false = ejecuta Stored Procedures directamente contra SQL Server. 
+
+\label{doc-func-members}
+\Hypertarget{class_api_examen_1_1cls_examen_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_api_examen_1_1cls_examen_a5c05497399dd6dfb78147e3b5e0c7b78}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ActualizarExamen@{ActualizarExamen}}
+\index{ActualizarExamen@{ActualizarExamen}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ActualizarExamen()}{ActualizarExamen()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a5c05497399dd6dfb78147e3b5e0c7b78} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Actualizar\+Examen (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Modifica un registro existente de examen en la base de datos. Valida los datos de entrada antes de proceder. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador del registro a modificar. Debe existir en la base de datos.\\
+\hline
+{\em nombre} & Nuevo nombre del examen.\\
+\hline
+{\em descripcion} & Nueva descripción del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} con {\ttfamily Exito = true} si se actualizó correctamente, o {\ttfamily Exito = false} con la descripción del error. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a1767fdcfe7358ec4b0bf7383097ac64e}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ActualizarViaSP@{ActualizarViaSP}}
+\index{ActualizarViaSP@{ActualizarViaSP}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ActualizarViaSP()}{ActualizarViaSP()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a1767fdcfe7358ec4b0bf7383097ac64e} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Actualizar\+Via\+SP (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la actualización de un registro invocando el Stored Procedure {\ttfamily sp\+Actualizar} mediante ADO.\+NET. Retorna error si el registro no existe. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador del registro a actualizar.\\
+\hline
+{\em nombre} & Nuevo nombre del examen.\\
+\hline
+{\em descripcion} & Nueva descripción del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} construida a partir de los parámetros OUTPUT del SP. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a9741fa77b20b295beeedfb03e43d04f3}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ActualizarViaWebService@{ActualizarViaWebService}}
+\index{ActualizarViaWebService@{ActualizarViaWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ActualizarViaWebService()}{ActualizarViaWebService()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a9741fa77b20b295beeedfb03e43d04f3} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Actualizar\+Via\+Web\+Service (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la actualización de un registro mediante una petición HTTP PUT al Web\+Service, enviando el objeto \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} serializado como JSON. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador del registro a actualizar.\\
+\hline
+{\em nombre} & Nuevo nombre del examen.\\
+\hline
+{\em descripcion} & Nueva descripción del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} deserializada desde la respuesta JSON del Web\+Service. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_ab93878765639bee600eef54b869b8f7e}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!AgregarExamen@{AgregarExamen}}
+\index{AgregarExamen@{AgregarExamen}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{AgregarExamen()}{AgregarExamen()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_ab93878765639bee600eef54b869b8f7e} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Agregar\+Examen (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Agrega un nuevo registro de examen a la base de datos. Valida los datos de entrada antes de proceder a cualquier capa de persistencia. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador único del examen. Debe ser mayor a cero.\\
+\hline
+{\em nombre} & Nombre del examen. No puede estar vacío ni superar 100 caracteres.\\
+\hline
+{\em descripcion} & Descripción del examen. No puede estar vacía ni superar 255 caracteres.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} con {\ttfamily Exito = true} y mensaje de confirmación, o {\ttfamily Exito = false} con la descripción del error ocurrido. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_aafe6d2535d4eb610bbc5d7cb10971880}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!AgregarViaSP@{AgregarViaSP}}
+\index{AgregarViaSP@{AgregarViaSP}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{AgregarViaSP()}{AgregarViaSP()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_aafe6d2535d4eb610bbc5d7cb10971880} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Agregar\+Via\+SP (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la inserción de un registro invocando el Stored Procedure {\ttfamily sp\+Agregar} mediante ADO.\+NET con parámetros de salida para control de errores en base de datos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador único del examen a insertar.\\
+\hline
+{\em nombre} & Nombre del examen.\\
+\hline
+{\em descripcion} & Descripción del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} construida a partir de los parámetros OUTPUT del SP. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_af115c5d9ca7b7d40d18e8cf5f2194492}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!AgregarViaWebService@{AgregarViaWebService}}
+\index{AgregarViaWebService@{AgregarViaWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{AgregarViaWebService()}{AgregarViaWebService()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_af115c5d9ca7b7d40d18e8cf5f2194492} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Agregar\+Via\+Web\+Service (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la inserción de un registro mediante una petición HTTP POST al Web\+Service, serializando el objeto \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} a formato JSON en el cuerpo de la petición. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador único del examen a insertar.\\
+\hline
+{\em nombre} & Nombre del examen.\\
+\hline
+{\em descripcion} & Descripción del examen.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} deserializada desde la respuesta JSON del Web\+Service. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_afef8401b1d358ebbaac8d35665523843}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ConsultarExamen@{ConsultarExamen}}
+\index{ConsultarExamen@{ConsultarExamen}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ConsultarExamen()}{ConsultarExamen()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_afef8401b1d358ebbaac8d35665523843} 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ Api\+Examen.\+cls\+Examen.\+Consultar\+Examen (\begin{DoxyParamCaption}\item[{string}]{nombre}{ = {\ttfamily null}, }\item[{string}]{descripcion}{ = {\ttfamily null}}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Consulta registros de examen aplicando filtros opcionales por nombre y/\+o descripción. Si no se proporcionan filtros retorna todos los registros existentes. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & Filtro parcial por nombre. Si es null o vacío no aplica el filtro.\\
+\hline
+{\em descripcion} & Filtro parcial por descripción. Si es null o vacío no aplica el filtro.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Lista de \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} con los registros que cumplen los criterios de búsqueda. Retorna lista vacía si no hay resultados o si ocurre un error. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a3a9ca759f32ced19dfab7e0dc38b2b30}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ConsultarViaSP@{ConsultarViaSP}}
+\index{ConsultarViaSP@{ConsultarViaSP}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ConsultarViaSP()}{ConsultarViaSP()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a3a9ca759f32ced19dfab7e0dc38b2b30} 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ Api\+Examen.\+cls\+Examen.\+Consultar\+Via\+SP (\begin{DoxyParamCaption}\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la consulta invocando el Stored Procedure {\ttfamily sp\+Consultar} mediante ADO.\+NET. Utiliza un System.\+Data.\+Sql\+Client.\+Sql\+Data\+Reader para iterar los resultados y construir la lista de objetos \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & Filtro parcial por nombre. Se envía como DBNull si es null.\\
+\hline
+{\em descripcion} & Filtro parcial por descripción. Se envía como DBNull si es null.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Lista de \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} con los registros encontrados.
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_ab44ca605df74bdb68654199dd2d7f963}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!ConsultarViaWebService@{ConsultarViaWebService}}
+\index{ConsultarViaWebService@{ConsultarViaWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{ConsultarViaWebService()}{ConsultarViaWebService()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_ab44ca605df74bdb68654199dd2d7f963} 
+List$<$ \doxymbox{\hyperlink{class_api_examen_1_1_examen_model}{Examen\+Model}} $>$ Api\+Examen.\+cls\+Examen.\+Consultar\+Via\+Web\+Service (\begin{DoxyParamCaption}\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la consulta mediante una petición HTTP GET al Web\+Service, enviando los parámetros de búsqueda como Query\+String en la URL. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & Filtro parcial por nombre. Se omite de la URL si es null o vacío.\\
+\hline
+{\em descripcion} & Filtro parcial por descripción. Se omite de la URL si es null o vacío.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Lista de \doxylink{class_api_examen_1_1_examen_model}{Examen\+Model} deserializada desde la respuesta JSON del Web\+Service. Retorna lista vacía si ocurre un error de comunicación. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_ae10188adee6628afcec5030b8d20c7d5}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!EliminarExamen@{EliminarExamen}}
+\index{EliminarExamen@{EliminarExamen}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{EliminarExamen()}{EliminarExamen()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_ae10188adee6628afcec5030b8d20c7d5} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Eliminar\+Examen (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina un registro de examen de la base de datos por su identificador. Valida que el Id sea mayor a cero antes de proceder. Delega la operación al método correspondiente según \doxylink{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}{Usar\+Web\+Service}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador del registro a eliminar. Debe ser mayor a cero.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} con {\ttfamily Exito = true} si se eliminó correctamente, o {\ttfamily Exito = false} con la descripción del error. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a7a54a442963e43611e9f91ffa3c24ae3}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!EliminarViaSP@{EliminarViaSP}}
+\index{EliminarViaSP@{EliminarViaSP}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{EliminarViaSP()}{EliminarViaSP()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a7a54a442963e43611e9f91ffa3c24ae3} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Eliminar\+Via\+SP (\begin{DoxyParamCaption}\item[{int}]{id\+Examen}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la eliminación de un registro invocando el Stored Procedure {\ttfamily sp\+Eliminar} mediante ADO.\+NET. Retorna error si el registro no existe en la base de datos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id\+Examen} & Identificador del registro a eliminar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} construida a partir de los parámetros OUTPUT del SP. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a84efff34d2a7bda22e393b0dc16498f5}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!EliminarViaWebService@{EliminarViaWebService}}
+\index{EliminarViaWebService@{EliminarViaWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{EliminarViaWebService()}{EliminarViaWebService()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a84efff34d2a7bda22e393b0dc16498f5} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Eliminar\+Via\+Web\+Service (\begin{DoxyParamCaption}\item[{int}]{id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Ejecuta la eliminación de un registro mediante una petición HTTP DELETE al Web\+Service, enviando el identificador del registro directamente en la URL. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador del registro a eliminar.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} deserializada desde la respuesta JSON del Web\+Service. 
+\end{DoxyReturn}
+\Hypertarget{class_api_examen_1_1cls_examen_a5e0e61a644a4c0de98f3c70c707edfe3}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!Validar@{Validar}}
+\index{Validar@{Validar}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{Validar()}{Validar()}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a5e0e61a644a4c0de98f3c70c707edfe3} 
+\doxymbox{\hyperlink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple}} Api\+Examen.\+cls\+Examen.\+Validar (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{string}]{nombre}{, }\item[{string}]{descripcion}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Aplica las reglas de negocio para verificar la integridad de los datos antes de persistirlos en cualquier capa de almacenamiento. Este método es invocado por todos los orquestadores de escritura. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Identificador a validar. Debe ser mayor a cero.\\
+\hline
+{\em nombre} & Nombre a validar. No puede ser nulo, vacío ni superar 100 caracteres.\\
+\hline
+{\em descripcion} & Descripción a validar. No puede ser nula, vacía ni superar 255 caracteres.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\doxylink{class_api_examen_1_1_respuesta_simple}{Respuesta\+Simple} con el primer error encontrado, o {\ttfamily null} si todos los datos son válidos. 
+\end{DoxyReturn}
+
+
+\label{doc-variable-members}
+\Hypertarget{class_api_examen_1_1cls_examen_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_api_examen_1_1cls_examen_a51dd289e8c20298eb270580190e5ee07}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!\_connectionString@{\_connectionString}}
+\index{\_connectionString@{\_connectionString}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{\_connectionString}{\_connectionString}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a51dd289e8c20298eb270580190e5ee07} 
+string Api\+Examen.\+cls\+Examen.\+\_\+connection\+String\hspace{0.3cm}{\ttfamily [private]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =}
+\DoxyCodeLine{\textcolor{stringliteral}{"{}Server=.\(\backslash\)\(\backslash\)SQLEXPRESS;Database=BdiExamen;Integrated\ Security=True;"{}}}
+
+\end{DoxyCode}
+
+
+Cadena de conexión para la instancia local de SQL Server Express. Utiliza autenticación de Windows (Integrated Security). 
+
+\Hypertarget{class_api_examen_1_1cls_examen_adff2183996ebf1d51b2117f3835a0dbe}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!\_urlWebService@{\_urlWebService}}
+\index{\_urlWebService@{\_urlWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{\_urlWebService}{\_urlWebService}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_adff2183996ebf1d51b2117f3835a0dbe} 
+string Api\+Examen.\+cls\+Examen.\+\_\+url\+Web\+Service\hspace{0.3cm}{\ttfamily [private]}}
+
+{\bfseries Initial value:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =}
+\DoxyCodeLine{\textcolor{stringliteral}{"{}http://localhost:5291"{}}}
+
+\end{DoxyCode}
+
+
+URL base donde se encuentra hosteada la Web API. Debe coincidir con el puerto configurado en \doxylink{namespace_ws_api_examen}{Ws\+Api\+Examen}. 
+
+\Hypertarget{class_api_examen_1_1cls_examen_a23299737df08e51bf6c660dbdb39585e}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!SP\_ACTUALIZAR@{SP\_ACTUALIZAR}}
+\index{SP\_ACTUALIZAR@{SP\_ACTUALIZAR}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{SP\_ACTUALIZAR}{SP\_ACTUALIZAR}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a23299737df08e51bf6c660dbdb39585e} 
+const string Api\+Examen.\+cls\+Examen.\+SP\+\_\+\+ACTUALIZAR = "{}sp\+Actualizar"{}\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{class_api_examen_1_1cls_examen_a20cfbad236d38bca82be6c4ff11f3cec}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!SP\_AGREGAR@{SP\_AGREGAR}}
+\index{SP\_AGREGAR@{SP\_AGREGAR}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{SP\_AGREGAR}{SP\_AGREGAR}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a20cfbad236d38bca82be6c4ff11f3cec} 
+const string Api\+Examen.\+cls\+Examen.\+SP\+\_\+\+AGREGAR = "{}sp\+Agregar"{}\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{class_api_examen_1_1cls_examen_a2c03d06c5da94d0f945f71cd0803669f}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!SP\_CONSULTAR@{SP\_CONSULTAR}}
+\index{SP\_CONSULTAR@{SP\_CONSULTAR}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{SP\_CONSULTAR}{SP\_CONSULTAR}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a2c03d06c5da94d0f945f71cd0803669f} 
+const string Api\+Examen.\+cls\+Examen.\+SP\+\_\+\+CONSULTAR = "{}sp\+Consultar"{}\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\Hypertarget{class_api_examen_1_1cls_examen_a6fff4f3a2392b22292740e22f318282c}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!SP\_ELIMINAR@{SP\_ELIMINAR}}
+\index{SP\_ELIMINAR@{SP\_ELIMINAR}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{SP\_ELIMINAR}{SP\_ELIMINAR}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a6fff4f3a2392b22292740e22f318282c} 
+const string Api\+Examen.\+cls\+Examen.\+SP\+\_\+\+ELIMINAR = "{}sp\+Eliminar"{}\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_api_examen_1_1cls_examen_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf}\index{ApiExamen.clsExamen@{ApiExamen.clsExamen}!UsarWebService@{UsarWebService}}
+\index{UsarWebService@{UsarWebService}!ApiExamen.clsExamen@{ApiExamen.clsExamen}}
+\doxysubsubsection{\texorpdfstring{UsarWebService}{UsarWebService}}
+{\footnotesize\ttfamily \label{class_api_examen_1_1cls_examen_a18ad9467a359494db7c5a91b1cf990bf} 
+bool Api\+Examen.\+cls\+Examen.\+Usar\+Web\+Service = false\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Indica el modo de acceso a datos que utilizará la clase. {\ttfamily true} para consumir el Web\+Service REST. {\ttfamily false} para ejecutar Stored Procedures directamente. 
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Api\+Examen/\+\doxymbox{\hyperlink{cls_examen_8cs}{cls\+Examen.\+cs}}\end{DoxyCompactItemize}

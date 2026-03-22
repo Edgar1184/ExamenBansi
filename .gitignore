@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Carpetas de compilación
+#**/bin/
+#**/obj/
+
+# NuGet
+packages/
+*.nupkg
+
+# Logs generados por la app
+#log_examen.txt
+
+# Documentación generada (opcional, comenta si quieres subirla)
+#Documentacion/

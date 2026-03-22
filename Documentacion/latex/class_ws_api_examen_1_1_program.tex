@@ -1,0 +1,55 @@
+\doxysection{Ws\+Api\+Examen.\+Program Class Reference}
+\hypertarget{class_ws_api_examen_1_1_program}{}\label{class_ws_api_examen_1_1_program}\index{WsApiExamen.Program@{WsApiExamen.Program}}
+
+
+Clase de inicio (Entry Point) de la aplicación.  
+
+
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \doxymbox{\hyperlink{class_ws_api_examen_1_1_program_a53fee6fd341e8d0b027e6a1f7896c731}{Main}} (string\+[$\,$]\+ args)
+\begin{DoxyCompactList}\small\item\em Punto de entrada principal del ejecutable. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase de inicio (Entry Point) de la aplicación. 
+
+Configura el host de la web, registra los servicios en el contenedor de dependencias (DI) y define el pipeline de ejecución de HTTP (Middleware). 
+
+\label{doc-func-members}
+\Hypertarget{class_ws_api_examen_1_1_program_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_ws_api_examen_1_1_program_a53fee6fd341e8d0b027e6a1f7896c731}\index{WsApiExamen.Program@{WsApiExamen.Program}!Main@{Main}}
+\index{Main@{Main}!WsApiExamen.Program@{WsApiExamen.Program}}
+\doxysubsubsection{\texorpdfstring{Main()}{Main()}}
+{\footnotesize\ttfamily \label{class_ws_api_examen_1_1_program_a53fee6fd341e8d0b027e6a1f7896c731} 
+void Ws\+Api\+Examen.\+Program.\+Main (\begin{DoxyParamCaption}\item[{string\+[$\,$]\+}]{args}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Punto de entrada principal del ejecutable. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em args} & Argumentos de línea de comandos pasados al iniciar la app. \\
+\hline
+\end{DoxyParams}
+Registro de Entity Framework Core con SQL Server. Se obtiene la cadena de conexión desde appsettings.\+json.
+
+Agrega soporte para controladores de API con atributos.
+
+Configuración de Swagger/\+\+Open\+API para la documentación automática.
+
+\begin{DoxyNote}{Note}
+Habilitar Swagger siempre en desarrollo para pruebas. Para producción, se recomienda restringir el acceso a la UI.
+\end{DoxyNote}
+
+
+Mapeo de rutas de los controladores registrados.
+
+Inicia la escucha de peticiones HTTP.
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Ws\+Api\+Examen/\+\doxymbox{\hyperlink{_ws_api_examen_2_program_8cs}{Program.\+cs}}\end{DoxyCompactItemize}

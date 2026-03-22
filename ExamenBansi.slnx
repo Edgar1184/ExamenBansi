@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiExamen.Tests/ApiExamen.Tests.csproj" Id="02b70eee-1611-447d-8153-b5068e56ee34" />
+  <Project Path="ApiExamen/ApiExamen.csproj" Id="c25b684a-c7fa-439b-ae0a-c892172ca38b" />
+  <Project Path="FrontExamen/FrontExamen.csproj" Id="7626373b-df88-445c-b90e-2f87ac238121" />
+  <Project Path="WsApiExamen/WsApiExamen.csproj" Id="36b5f0cc-bdac-4fb3-9934-f132c7012aaa" />
+</Solution>
